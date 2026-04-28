@@ -1,0 +1,23 @@
+{
+  "products": [
+    { "id": 1, "name": "Antique Jwellery", "price": 8999, "category": "GOLD", "image": "/Antique Jwellery.png", "metalType": "Chains", "collection": "Classic Collection" },
+    { "id": 2, "name": "Rings", "price": 2000, "category": "GOLD", "image": "/Ring.png", "metalType": "Rings", "collection": "Festival Collection" },
+    { "id": 3, "name": "Bilqis Kundan", "price": 7999, "category": "GOLD", "image": "/Bilqis Kundan.png", "metalType": "Chains", "collection": "Festival Collection" },
+    { "id": 4, "name": "Necklace", "price": 6500, "category": "GOLD", "image": "/Necklace.png", "metalType": "Chains", "collection": "Classic Collection" },
+    { "id": 5, "name": "Silver Necklace", "price": 4500, "category": "SILVER", "image": "/Silver Necklace.png", "metalType": "Chains", "collection": "Festival Collection" },
+    { "id": 6, "name": "GoldBangles", "price": 3000, "category": "GOLD", "image": "/GoldBangles.png", "metalType": "Bangles", "collection": "Festival Collection" },
+    { "id": 7, "name": "EarRings", "price": 2500, "category": "GOLD", "image": "/EarRings.png", "metalType": "Earrings", "collection": "Festival Collection" },
+    { "id": 8, "name": "Jumka", "price": 3500, "category": "GOLD", "image": "/Jumka.png", "metalType": "Earrings", "collection": "Festival Collection" },
+    { "id": 9, "name": "GoldNecklace", "price": 10000, "category": "GOLD", "image": "/GoldNecklace.png", "metalType": "Chains", "collection": "Festival Collection" },
+    { "id": 10, "name": "SilverBangles", "price": 4500, "category": "SILVER", "image": "/SilverBangles.png", "metalType": "Bangles", "collection": "Festival Collection" },
+    { "id": 11, "name": "HongEarRings", "price": 3999, "category": "SILVER", "image": "/HongEarRings.png", "metalType": "Earrings", "collection": "Classic Collection" },
+    { "id": 12, "name": "Locket", "price": 2500, "category": "SILVER", "image": "/Locket.png", "metalType": "Lockets", "collection": "Festival Collection" },
+    { "id": 13, "name": "SBlackBeats", "price": 4500, "category": "SILVER", "image": "/SBlackBeats.png", "metalType": "Chains", "collection": "Classic Collection" },
+    { "id": 14, "name": "Studs", "price": 2999, "category": "SILVER", "image": "/Studs.png", "metalType": "Earrings", "collection": "Festival Collection" },
+    { "id": 15, "name": "Bangles", "price": 4500, "category": "GOLD", "image": "/Bangles.png", "metalType": "Bangles", "collection": "Festival Collection" },
+    { "id": 16, "name": "Pearl Short Chain", "price": 2000, "category": "PEARL", "image": "/Pearl Short Chain.png", "metalType": "Chains", "collection": "Festival Collection" },
+    { "id": 17, "name": "Lakshmi Three Layer", "price": 3500, "category": "PEARL", "image": "/Lakshmi Three Layer.png", "metalType": "Chains", "collection": "Festival Collection" },
+    { "id": 18, "name": "Hong Chain", "price": 5999, "category": "PEARL", "image": "/Hong Chain.png", "metalType": "Chains", "collection": "Classic Collection" },
+    { "id": 19, "name": "Cluster Pearl", "price": 4500, "category": "PEARL", "image": "/Cluster Pearl.png", "metalType": "Earrings", "collection": "Festival Collection" }
+  ]
+}
